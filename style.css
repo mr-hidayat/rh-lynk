@@ -1,0 +1,19 @@
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            /* Latar belakang gelap lembut & estetik Dark */
+            background: radial-gradient(circle at top, #121824 0%, #0a0d14 100%);
+        }
+
+        /* Penyesuaian Scrollbar */
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0d14;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #1f293d;
+            border-radius: 10px;
+        }
